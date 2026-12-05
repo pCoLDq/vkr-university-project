@@ -26,7 +26,12 @@ yarn-error.log*
 *.pfx
 *.keystore
 
-# The archived upload assets in backend/storage are intentionally not ignored.
+# Local database files
+*.sqlite
+*.sqlite3
+*.db
+
+# The archived upload assets in backend/storage and the SQL dump are intentionally not ignored.
 lerna-debug.log*
 
 # OS

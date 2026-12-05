@@ -12,4 +12,6 @@ The frontend and backend are kept together in one repository solely for storage 
 
 ## Notes
 
-Environment files, credentials, local database files, database exports, dependencies, build output, and editor-specific files are excluded from version control. To run the project locally, create the required environment configuration files manually.
+Environment files, credentials, local database files, dependencies, build output, and editor-specific files are excluded from version control. To run the project locally, create the required environment configuration files manually.
+
+SQL dump of db is in backend/ dir :)

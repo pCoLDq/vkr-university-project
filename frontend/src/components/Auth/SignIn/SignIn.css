@@ -1,0 +1,58 @@
+.auth-block {
+    margin-top: 45px;
+    box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 4px;
+    width: 400px;
+    margin-left: 50%;
+    transform: translate(-50%);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+}
+
+input {
+    font-family: 'Montserrat', sans-serif;
+    margin-bottom: 20px;
+    padding: 12px;
+    border: 2px solid #D5DBE2;
+    border-radius: 5px;
+    width: 100%;
+}
+
+button {
+    margin-top: 10px;
+    cursor: pointer;
+    font-family: 'Montserrat', sans-serif;
+    appearance:none;
+    padding:12px;
+    border:none;
+    background-color:#5E98FF;
+    color:#fff;
+    font-weight:600;
+    border-radius:5px;
+    width:160px;
+}
+
+input:-webkit-autofill{
+    box-shadow: inset 0 0 0 1000px #fff;
+}
+
+.unregistered-case {
+    display: flex;
+    justify-content:center;
+}
+
+.unregistered-case > p {
+    margin-top: 25px;
+    font-family: 'Montserrat', sans-serif;
+
+}
+
+.signup-button {
+    text-decoration: none;
+    color:#5E98FF;
+}

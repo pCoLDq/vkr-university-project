@@ -1,0 +1,25 @@
+.sections {
+    height: 86px;
+    display: flex;
+    margin-left: -90px;
+}
+
+.sections :not(:first-child) {
+    margin-left: 150px;
+}
+
+.section {
+    padding-top: 27px;
+    padding-bottom: 42px;
+    height: 30px;
+}
+
+.section-text {
+    font-family: 'Montserrat', sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 24px;
+    margin: 0;
+    line-height: 29px;
+    color: #FFFFFF;
+}

@@ -1,0 +1,4 @@
+node_modules/*z
+data/*
+src2/*
+.eslintrc.js

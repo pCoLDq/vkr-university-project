@@ -1,0 +1,8 @@
+.control {
+    display: flex;
+    padding-top: 20px;
+}
+
+.control :not(:first-child) {
+    margin-left: 20px;
+}
